@@ -31,7 +31,7 @@ Get `modbus-simulator-<version>-win7-x86.exe` from **[Releases](https://github.c
 - Modbus TCP and Modbus RTU over a COM port, with com0com instructions for a virtual COM pair
 - Coils, Discrete Inputs, Holding and Input Registers; values edited in 11 formats with byte and word swap
 - Up to 84 unit IDs, each with its own memory, switched on and off with one click; several TCP servers in tabs
-- Value generators and models of a drive, a tank, a valve and a heater; links between registers
+- Value generators, custom sequences with a duration for each step, and models of a drive, a tank, a valve and a heater; links between registers
 - RX/TX traffic log, write log with copying to Excel, TCP client list
 - Simulation of real devices: response delay, TCP client limit, PDU limit, skipped replies, write protection, for all units or a single one
 - Register files saved and loaded; English and Russian interface
